@@ -1,1 +1,8 @@
-# Adblocker-for-android
+# مانع الإعلانات (Android + C++)
+
+## طريقة الحصول على APK
+1. أنشئ حساباً على github.com ثم مستودعاً جديداً (New repository).
+2. ارفع كل محتويات هذا المجلد إلى المستودع (Add file > Upload files)، مع مجلد `.github`.
+3. افتح تبويب **Actions** وانتظر انتهاء "Build APK" (5-10 دقائق).
+4. ادخل على آخر تشغيل ونزّل **adblock-apk** من قسم Artifacts (ملف ZIP بداخله app-debug.apk).
+5. انقل الـAPK إلى هاتفك وثبّته (فعّل "التثبيت من مصادر غير معروفة").
